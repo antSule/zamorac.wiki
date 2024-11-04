@@ -2,8 +2,8 @@
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # Ticketmeštar
-Tim: <TG05.4>\n
-Zamorac \n
-Nastavnik: Vlado Sruk ~n
-Članovi tima: \n
+Tim: <TG05.4>
+Zamorac
+Nastavnik: Vlado Sruk
+Članovi tima:
 
