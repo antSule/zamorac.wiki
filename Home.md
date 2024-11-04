@@ -6,4 +6,11 @@ Tim: <TG05.4>
 Zamorac
 Nastavnik: Vlado Sruk
 Članovi tima:
+Ana Angelov
+Lana Frleta
+Ena Gladović
+Luka Maleš
+Antun Slaviček
+Antonio Šulenta
+Nikola Zrnc
 
