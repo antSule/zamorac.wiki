@@ -1,1 +1,12 @@
--
+| **Rev** | Opis promjene/dodataka  |Autori  | Datum |
+|---|---|---|---|
+|  0.1 | Napravljen predložak  | Ena Gladović   | 29.10.2024   |
+|  0.2 | Napravljeni obrasci uporabe| Ena Gladović, Antun Slaviček   | 2.11.2024.  |
+|   0.3|   Napravljena analiza zahtjeva - funkcionalni zahtjevi te dionici. Napravljeni početni UML - dijagrami |  Ena Gladović, Antun Slaviček | 5.11.2024   |
+|   0.4| Napravljena tema 4. Specifikacija zahtjeva sustava - popravljeni obrasci uporabe te napravljeni novi UML-dijagrami   |  Ena Gladović, Antun Slaviček | 5.11.2024   |
+|  0.5 | Napisan opis projektnog zadatka  | Lana Frleta  |  5.11.2024. |
+| 0.6  | Dodani nefunkcionalni zahtjevi   | Ena Gladović   | 7.11.2024   |
+|  0.7 |  Napravljeni sekvencijski dijagrami te ažurirani funkcionalni zahtjevi. Napravljena Baza podataka (ER dijagram, relacijski dijagram, Opis tablica) | Antun Slaviček  | 7.11.2024.   |
+|   0.8| Napisan opis arhitekture  | Ena Gladović | 8.11.2024.  |
+|  0.9 |  Napisano obrazloženje odabira arhitekture | Lana Frleta | 8.11.2024.  |
+|  0.10 | Ažuriran opis arhitekture. Započet prikaz aktivnosti grupe (na temelju bilješki sa sastanka).  | Ena Gladović  |   9.11.2024.|
