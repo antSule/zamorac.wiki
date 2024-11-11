@@ -1,1 +1,1 @@
-ne znam kako se makne footer :(
+Zamorac
