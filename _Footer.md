@@ -1,1 +1,1 @@
-slucajno sam napravila ovaj dio
+kako se makne footer :(
