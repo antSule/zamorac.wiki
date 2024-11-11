@@ -1,1 +1,1 @@
-kako se makne footer :(
+ne znam kako se makne footer :(
