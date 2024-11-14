@@ -10,3 +10,5 @@
 |   0.8| Napisan opis arhitekture  | Ena Gladović | 8.11.2024.  |
 |  0.9 |  Napisano obrazloženje odabira arhitekture | Lana Frleta | 8.11.2024.  |
 |  0.10 | Ažuriran opis arhitekture. Započet prikaz aktivnosti grupe (na temelju bilješki sa sastanka).  | Ena Gladović  |   9.11.2024.|
+| 0.11| Napravljene sitne izmjene u funkcionalnim zahtjevima i ažuriran dnevnik aktivnosti grupe. |Ena Gladović | 12.11.2024.|
+|0.12.| Napravljene izmjene u Analizi zahtjeva, Specifikaciji zahtjeva sustava i Arhitektura i dizajn sustava. |Antun Slaviček|14.11.2024.|
