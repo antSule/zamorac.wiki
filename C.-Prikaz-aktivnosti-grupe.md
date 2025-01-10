@@ -38,12 +38,24 @@
 > > 1. Promjena podataka u relacijskom i ER modelu baze podataka
 > > 2. Postići ključnu funkcionalnost pregleda omiljenih izvođača u aplikaciji
 
-**%. sastanak**
+**5. sastanak**
 * Datum: 12. studenog 2024
 * Prisustvovali: Ana Angelov, Lana Frleta, Ena Gladović, Luka Maleš, Antun Slaviček, Antonio Šulenta, Nikola Zrnc
 * Teme sastanka:
 > * napraviti prijavu u aplikaciju putem Google-a
 > * izmijeniti dokumentaciju da odgovara tom zahtjevu
+
+**6. sastanak**
+* Datum: 29. prosinca 2024
+* Prisustvovali: Ana Angelov, Ena Gladović, Luka Maleš, Antun Slaviček, Antonio Šulenta, Nikola Zrnc
+* Teme sastanka:
+> * dogovoriti zadatke za daljni razvoj aplikacije
+> * podijeliti uloge i zadatke: 
+> > 1. Dokumentacija 
+> > 2. Klasican login i login preko Spotifyja, backend i frontend
+> > 3. Dodati funkcionalnosti Google maps-a i Ticketmastera
+
+
 
 
 # Plan rada
