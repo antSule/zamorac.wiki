@@ -16,4 +16,4 @@
 |0.14|Napisan primjer za ispitivanje programskog rješenja|Ena Gladović|15.1.2025.|
 |0.15|Izmijenjeni primjeri za ispitivanje programskog rješenja|Ana Angelov|20.1.2025.|
 |0.16|Izmijenjen opis projektnog zadataka|Ena Gladović|21.1.2025.|
-|0.17|Napisan (ne do kraja) Zaključak i budući rad|22.1.2025.|
+|0.17|Napisan (ne do kraja) Zaključak i budući rad|Ena Gladović|22.1.2025.|
