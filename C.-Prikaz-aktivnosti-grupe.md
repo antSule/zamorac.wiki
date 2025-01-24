@@ -59,6 +59,23 @@
 
 
 # Plan rada
+U tablici je prikazana očekivana dinamika rada projektu.
+
+| **Tjedan** | **CIlj** | 
+|-------------|-------------------------------------|
+|1| Dogovor o načinu vođenja projekta te odabir voditelja|
+|2| Tehnička priprema i postavljanje projekta|
+|3| Rad na sigurnosti stranice |
+|4| Pokušaj implementacije prijave pomoću Spotifya|
+|5| Login putem Google računa|
+|6| Implementacija funkcionalnosti za omiljene izvođače sa Spotifya|
+|7| Proširenje Spotify funkcionalnosti |
+|8| Spajanje Google Maps-a te Ticketmaster|
+|9| Dodavanje uloga: admin, izvođač te ubični korisnik|
+|10| Optimiziranje i otklanjanje grešaka|
+|11| Optimiziranje i otklanjanje grešaka|
+|12| Optimiziranje i otklanjanje grešaka|
+
 # Tablica aktivnosti
 | **Naziv**                              | Nikola Zrnc | Antonio Šulenta | Antun Slaviček | Luka Maleš | Ana Angelov | Lana Frleta | Ena Gladović |
 |----------------------------------------|----------|----------|----------|----------|----------|----------|----------|
