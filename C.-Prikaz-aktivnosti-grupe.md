@@ -87,6 +87,8 @@
 | autorizacija session-a           |          |    4h      |          |          |          |          |          |
 | izrada baze podataka                   |          |          |          |          |          |          |          |
 | spajanje s bazom podataka              |          |          |          |          |          |          |          |
+| upravljanje ulogama                    |          |          |          |          |          |          |          |
+| funkcionalnosti upravljanja koncertima |          |          |          |          |          |          |          |
 | izrada prezentacije                    |          |          |          |          |          |          |   3h       |
 | rad na frontendu                    |          |    12h      |      120h    |          |          |      20h    |          |
 | deploy aplikacije                    |          |    12h      |          |          |          |          |          |
