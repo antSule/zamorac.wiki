@@ -70,14 +70,14 @@
 | Sekvencijski dijagrami                 |          |          |  8h      |          |          |          |       2h   |
 | Opis ostalih zahtjeva                  |          |          |          |          |          |          |       3h   |
 | Arhitektura i dizajn sustava           |          |          |    10h   |          |          |      5h    |     4.5h     |
-| Baza podataka                          |          |          |     2h   |          |   10h     |          |          |
+| Baza podataka                          |          |          |     2h   |          |        |          |          |
 | Dijagram razreda                       |          |          |          |          |          |          |   1h       |
 | Dijagram stanja                        |          |          |          |          |          |          |          |
 | Dijagram aktivnosti                    |          |          |          |          |          |          |          |
-| Dijagram komponenti                    |          |          |          |          |   3h       |          |          |
+| Dijagram komponenti                    |          |          |          |          |   1h       |          |          |
 | Korištene tehnologije i alati          |          |          |          |          |     1h     |          |          |
 | Ispitivanje programskog rješenja       |          |          |          |          |     20h   |          |          |
-| Dijagram razmještaja                   |          |          |          |          |      3h    |          |          |
+| Dijagram razmještaja                   |          |          |          |          |      1h    |          |          |
 | Upute za puštanje u pogon              |          |          |          |          |      1h    |          |          |
 | Dnevnik sastajanja                     |          |          |          |          |          |          |    1h      |
 | Zaključak i budući rad                 |          |          |          |          |          |          |     4h     |
