@@ -63,13 +63,13 @@
 | **Naziv**                              | Nikola Zrnc | Antonio Šulenta | Antun Slaviček | Luka Maleš | Ana Angelov | Lana Frleta | Ena Gladović |
 |----------------------------------------|----------|----------|----------|----------|----------|----------|----------|
 | Upravljanje projektom                  |          |          |          |          |          |          |          |
-| Opis projektnog zadatka                |          |          |          |          |          |          |     1.5h |
+| Opis projektnog zadatka                |          |          |          |          |          |     4h     |     1.5h |
 | Funkcionalni zahtjevi                  |          |          |  15h     |          |          |          |       15h|
 | Opis pojedinih obrazaca                |          |          |  10h     |          |          |          |    10h   |
 | Dijagram obrazaca                      |          |          |  8h      |          |          |          |          |
 | Sekvencijski dijagrami                 |          |          |  8h      |          |          |          |          |
 | Opis ostalih zahtjeva                  |          |          |          |          |          |          |       2h   |
-| Arhitektura i dizajn sustava           |          |          |    10h   |          |          |    ?      |     4h     |
+| Arhitektura i dizajn sustava           |          |          |    10h   |          |          |      5h    |     4h     |
 | Baza podataka                          |          |          |     2h   |          |          |          |          |
 | Dijagram razreda                       |          |          |          |          |          |          |          |
 | Dijagram stanja                        |          |          |          |          |          |          |          |
@@ -88,7 +88,7 @@
 | izrada baze podataka                   |          |          |          |          |          |          |          |
 | spajanje s bazom podataka              |          |          |          |          |          |          |          |
 | izrada prezentacije                    |          |          |          |          |          |          |   3h       |
-| rad na frontendu                    |          |    12h      |      120h    |          |          |          |          |
+| rad na frontendu                    |          |    12h      |      120h    |          |          |      20h    |          |
 | deploy aplikacije                    |          |    12h      |          |          |          |          |          |
 | dizajn aplikacije                    |          |          |          |    40h      |          |          |          |
 
