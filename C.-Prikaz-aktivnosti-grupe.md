@@ -62,16 +62,16 @@
 # Tablica aktivnosti
 | **Naziv**                              | Nikola Zrnc | Antonio Šulenta | Antun Slaviček | Luka Maleš | Ana Angelov | Lana Frleta | Ena Gladović |
 |----------------------------------------|----------|----------|----------|----------|----------|----------|----------|
-| Upravljanje projektom                  |          |          |          |          |          |          |          |
+| Upravljanje projektom                  |   10h       |     10h     |     10h     | 10h         |        10h  |          |     10h     |
 | Opis projektnog zadatka                |          |          |          |          |          |     4h     |     1.5h |
 | Funkcionalni zahtjevi                  |          |          |  15h     |          |          |          |       15h|
 | Opis pojedinih obrazaca                |          |          |  10h     |          |          |          |    10h   |
-| Dijagram obrazaca                      |          |          |  8h      |          |          |          |          |
-| Sekvencijski dijagrami                 |          |          |  8h      |          |          |          |          |
-| Opis ostalih zahtjeva                  |          |          |          |          |          |          |       2h   |
-| Arhitektura i dizajn sustava           |          |          |    10h   |          |          |      5h    |     4h     |
+| Dijagram obrazaca                      |          |          |  8h      |          |          |          |      8h    |
+| Sekvencijski dijagrami                 |          |          |  8h      |          |          |          |       2h   |
+| Opis ostalih zahtjeva                  |          |          |          |          |          |          |       3h   |
+| Arhitektura i dizajn sustava           |          |          |    10h   |          |          |      5h    |     4.5h     |
 | Baza podataka                          |          |          |     2h   |          |          |          |          |
-| Dijagram razreda                       |          |          |          |          |          |          |          |
+| Dijagram razreda                       |          |          |          |          |          |          |   1h       |
 | Dijagram stanja                        |          |          |          |          |          |          |          |
 | Dijagram aktivnosti                    |          |          |          |          |          |          |          |
 | Dijagram komponenti                    |          |          |          |          |          |          |          |
@@ -79,9 +79,9 @@
 | Ispitivanje programskog rješenja       |          |          |          |          |          |          |          |
 | Dijagram razmještaja                   |          |          |          |          |          |          |          |
 | Upute za puštanje u pogon              |          |          |          |          |          |          |          |
-| Dnevnik sastajanja                     |          |          |          |          |          |          |          |
-| Zaključak i budući rad                 |          |          |          |          |          |          |     3h     |
-| Popis literature                       |          |          |          |          |          |          |          |
+| Dnevnik sastajanja                     |          |          |          |          |          |          |    1h      |
+| Zaključak i budući rad                 |          |          |          |          |          |          |     4h     |
+| Popis literature                       |          |          |          |          |          |          |   0.5h       |
 | Login i web security   | 40h         |     20h     |          |          |          |          |          |
 | Dohvaćanje podataka sa spotifyja i google-a                      |    20h      |        6h  |          |          |          |          |          |
 | autorizacija session-a           |      10h    |    4h      |          |          |          |          |          |
@@ -89,7 +89,7 @@
 | spajanje s bazom podataka              |      3h    |          |          |          |          |          |          |
 | upravljanje ulogama                    |     5h     |          |          |          |          |          |          |
 | funkcionalnosti upravljanja koncertima |     60h     |          |          |          |          |          |          |
-| izrada prezentacije                    |          |          |          |          |          |          |   3h       |
+| izrada prezentacije                    |          |          |          |          |          |          |   3.5h       |
 | rad na frontendu                    |    30h      |    12h      |      120h    |          |          |      20h    |          |
 | deploy aplikacije                    |          |    12h      |          |          |          |          |          |
 | dizajn aplikacije                    |          |          |          |    40h      |          |          |          |
