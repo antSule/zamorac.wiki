@@ -21,3 +21,4 @@
 |0.19|Dodani primjeri za ispitivanje programskog rješenja|Ana Angelov|22.1.2025.|
 |0.20|Završeni primjeri za ispitivanje programskog rješenja|Ana Angelov|23.1.2025.|
 |0.21|Dodana tablica aktivnosti|Ena Gladović|24.1.2025.|
+|0.22|Napisan Zaključak do kraja, ključni izazovi i rješenja|Ena Gladović|24.1.2025.|
