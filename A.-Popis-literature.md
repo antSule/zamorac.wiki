@@ -7,4 +7,7 @@
 7. React tutorial, https://www.youtube.com/watch?v=edBx-fjgh4k&list=LL&index=3&t=3485s&ab_channel=ZAINKEEPSCODE
 8. React tutorial, https://www.youtube.com/watch?v=b9eMGE7QtTk&list=LL&index=6&ab_channel=JavaScriptMastery
 9. React tutorial, https://www.youtube.com/watch?v=OtqxDT0IlHI&t=772s&ab_channel=cods
-10. ChatGPT, https://chatgpt.com/
+10. Oauth2 in SpringBoot tutorial, https://youtu.be/us0VjFiHogo?si=Vgackqsa8MTD8vHj
+11. Dijagram komponenti, https://youtu.be/Y2llwZT1VLE?si=iAzHJ_Sb7x6VBfB0
+12. Dijagram razmještaja, https://youtu.be/nTtQwGoUUNc?si=xuSNS_25J5KXIL8D
+13. ChatGPT, https://chatgpt.com/
