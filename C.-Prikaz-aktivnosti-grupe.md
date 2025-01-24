@@ -102,3 +102,5 @@ Dijagram prikazuje aktivnost grupe po tjednima. Prikazane su samo promjene dodan
 
 
 # Kjučni izazovi i rješenja
+Najveći izazov s kojim smo se susreli odmah na početku izrade aplikacije bio je upoznavanje i savladavanje svih novih tehnologija potrebnih za izradu aplikacije. Skoro nitko od nas se do sad nije susreo s alatima poput Reacta ili čak Githuba. Još jedan od problema bio je općenito timski rad i usklađenost s drugima u grupi. Te probleme smo riješavali postupno kroz projekt. Uz tutoriale i međusobnu suradnju smo naučili korisititi potrebne alate, a kroz jasnu i čestu komunikacijiu naučili smo i raditi u timu. 
+ 
