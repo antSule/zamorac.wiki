@@ -22,3 +22,5 @@
 |0.20|Završeni primjeri za ispitivanje programskog rješenja|Ana Angelov|23.1.2025.|
 |0.21|Dodana tablica aktivnosti|Ena Gladović|24.1.2025.|
 |0.22|Napisan Zaključak do kraja, ključni izazovi i rješenja|Ena Gladović|24.1.2025.|
+|0.23|Dodan dijagram komponenata i dijagram razmještaja|Ana Angelov|24.1.2025.|
+|0.24|Uređene preostale točke dokumentacije (Upute za instalaciju, korišteni alati, itd.)|Ana Angelov|24.1.2025.
