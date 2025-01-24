@@ -60,6 +60,38 @@
 
 # Plan rada
 # Tablica aktivnosti
+| **Naziv**                              | Nikola Zrnc | Antonio Šulenta | Antun Slaviček | Luka Maleš | Ana Angelov | Lana Frleta | Ena Gladović |
+|----------------------------------------|----------|----------|----------|----------|----------|----------|----------|
+| Upravljanje projektom                  |          |          |          |          |          |          |          |
+| Opis projektnog zadatka                |          |          |          |          |          |          |     1.5h     |
+| Funkcionalni zahtjevi                  |          |          |          |          |          |          |       6h   |
+| Opis pojedinih obrazaca                |          |          |          |          |          |          |    3h      |
+| Dijagram obrazaca                      |          |          |          |          |          |          |          |
+| Sekvencijski dijagrami                 |          |          |          |          |          |          |          |
+| Opis ostalih zahtjeva                  |          |          |          |          |          |          |       2h   |
+| Arhitektura i dizajn sustava           |          |          |    10h      |          |          |    ?      |     4h     |
+| Baza podataka                          |          |          |     2h     |          |          |          |          |
+| Dijagram razreda                       |          |          |          |          |          |          |          |
+| Dijagram stanja                        |          |          |          |          |          |          |          |
+| Dijagram aktivnosti                    |          |          |          |          |          |          |          |
+| Dijagram komponenti                    |          |          |          |          |          |          |          |
+| Korištene tehnologije i alati          |          |          |          |          |          |          |          |
+| Ispitivanje programskog rješenja       |          |          |          |          |          |          |          |
+| Dijagram razmještaja                   |          |          |          |          |          |          |          |
+| Upute za puštanje u pogon              |          |          |          |          |          |          |          |
+| Dnevnik sastajanja                     |          |          |          |          |          |          |          |
+| Zaključak i budući rad                 |          |          |          |          |          |          |     3h     |
+| Popis literature                       |          |          |          |          |          |          |          |
+| Login i web security   |          |     20h     |          |          |          |          |          |
+| Dohvaćanje podataka sa spotifyja i google-a                      |          |        6h  |          |          |          |          |          |
+| autorizacija session-a           |          |    4h      |          |          |          |          |          |
+| izrada baze podataka                   |          |          |          |          |          |          |          |
+| spajanje s bazom podataka              |          |          |          |          |          |          |          |
+| izrada prezentacije                    |          |          |          |          |          |          |   3h       |
+| rad na frontendu                    |          |    12h      |      60h    |          |          |          |          |
+| deploy aplikacije                    |          |    12h      |          |          |          |          |          |
+| dizajn aplikacije                    |          |          |          |    40h      |          |          |          |
+
 # Dijagram pregleda promjena
 
 ![Commits over time](https://github.com/user-attachments/assets/c05071dc-0d68-445a-805b-54d1785fe957)
