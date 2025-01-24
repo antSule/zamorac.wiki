@@ -82,15 +82,15 @@
 | Dnevnik sastajanja                     |          |          |          |          |          |          |          |
 | Zaključak i budući rad                 |          |          |          |          |          |          |     3h     |
 | Popis literature                       |          |          |          |          |          |          |          |
-| Login i web security   |          |     20h     |          |          |          |          |          |
-| Dohvaćanje podataka sa spotifyja i google-a                      |          |        6h  |          |          |          |          |          |
-| autorizacija session-a           |          |    4h      |          |          |          |          |          |
-| izrada baze podataka                   |          |          |          |          |          |          |          |
-| spajanje s bazom podataka              |          |          |          |          |          |          |          |
-| upravljanje ulogama                    |          |          |          |          |          |          |          |
-| funkcionalnosti upravljanja koncertima |          |          |          |          |          |          |          |
+| Login i web security   | 40h         |     20h     |          |          |          |          |          |
+| Dohvaćanje podataka sa spotifyja i google-a                      |    20h      |        6h  |          |          |          |          |          |
+| autorizacija session-a           |      10h    |    4h      |          |          |          |          |          |
+| izrada baze podataka                   |      3h    |          |          |          |          |          |          |
+| spajanje s bazom podataka              |      3h    |          |          |          |          |          |          |
+| upravljanje ulogama                    |     5h     |          |          |          |          |          |          |
+| funkcionalnosti upravljanja koncertima |     50h     |          |          |          |          |          |          |
 | izrada prezentacije                    |          |          |          |          |          |          |   3h       |
-| rad na frontendu                    |          |    12h      |      120h    |          |          |      20h    |          |
+| rad na frontendu                    |    30h      |    12h      |      120h    |          |          |      20h    |          |
 | deploy aplikacije                    |          |    12h      |          |          |          |          |          |
 | dizajn aplikacije                    |          |          |          |    40h      |          |          |          |
 
