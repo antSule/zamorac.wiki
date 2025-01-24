@@ -81,7 +81,7 @@
 | Upute za puštanje u pogon              |          |          |          |          |      1h    |          |          |
 | Dnevnik sastajanja                     |          |          |          |          |          |          |    1h      |
 | Zaključak i budući rad                 |          |          |          |          |          |          |     4h     |
-| Popis literature                       |      0.5h    |   0.5h       |     0.5h     |     0.5h     |     0.5h     |    0.5h      |   0.5h       |
+| Popis literature                       |         |         |       |          |         |          |   0.5h       |
 | Login i web security   | 40h         |     20h     |          |          |          |          |          |
 | Dohvaćanje podataka sa spotifyja i google-a                      |    20h      |        6h  |          |          |     3h     |          |          |
 | autorizacija session-a           |      10h    |    4h      |          |          |          |          |          |
