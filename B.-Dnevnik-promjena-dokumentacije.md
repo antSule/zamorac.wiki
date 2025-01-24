@@ -9,14 +9,15 @@
 |  0.7 |  Napravljeni sekvencijski dijagrami te ažurirani funkcionalni zahtjevi. Napravljena Baza podataka (ER dijagram, relacijski dijagram, Opis tablica) | Antun Slaviček  | 7.11.2024.   |
 |   0.8| Napisan opis arhitekture  | Ena Gladović | 8.11.2024.  |
 |  0.9 |  Napisano obrazloženje odabira arhitekture | Lana Frleta | 8.11.2024.  |
-|  0.10 | Ažuriran opis arhitekture. Započet prikaz aktivnosti grupe (na temelju bilješki sa sastanka).  | Ena Gladović  |   9.11.2024.|
-| 0.11| Napravljene sitne izmjene u funkcionalnim zahtjevima i ažuriran dnevnik aktivnosti grupe. |Ena Gladović | 12.11.2024.|
-|0.12.| Napravljene izmjene u Analizi zahtjeva, Specifikaciji zahtjeva sustava i Arhitektura i dizajn sustava. |Antun Slaviček|14.11.2024.|
-|0.13|Napravljen predložak za nove dijelove dokumentacije |Ana Angelov|8.1.2025.|
-|0.14|Napisan primjer za ispitivanje programskog rješenja|Ena Gladović|15.1.2025.|
-|0.15|Izmijenjeni primjeri za ispitivanje programskog rješenja|Ana Angelov|20.1.2025.|
-|0.16|Izmijenjen opis projektnog zadataka|Ena Gladović|21.1.2025.|
-|0.17|Napisan (ne do kraja) Zaključak i budući rad|Ena Gladović|22.1.2025.|
-|0.18|Dodani primjeri za ispitivanje programskog rješenja|Ana Angelov|22.1.2025.|
-|0.19|Završeni primjeri za ispitivanje programskog rješenja|Ana Angelov|23.1.2025.|
-|0.20|Dodana tablica aktivnosti|Ena Gladović|24.1.2025.|
+|  0.10 |  Napisana organizacija sustava na visokoj razini i organizacija aplikacije | Lana Frleta | 8.11.2024.  |
+|  0.11 | Ažuriran opis arhitekture. Započet prikaz aktivnosti grupe (na temelju bilješki sa sastanka).  | Ena Gladović  |   9.11.2024.|
+| 0.12| Napravljene sitne izmjene u funkcionalnim zahtjevima i ažuriran dnevnik aktivnosti grupe. |Ena Gladović | 12.11.2024.|
+|0.13| Napravljene izmjene u Analizi zahtjeva, Specifikaciji zahtjeva sustava i Arhitektura i dizajn sustava. |Antun Slaviček|14.11.2024.|
+|0.14|Napravljen predložak za nove dijelove dokumentacije |Ana Angelov|8.1.2025.|
+|0.15|Napisan primjer za ispitivanje programskog rješenja|Ena Gladović|15.1.2025.|
+|0.16|Izmijenjeni primjeri za ispitivanje programskog rješenja|Ana Angelov|20.1.2025.|
+|0.17|Izmijenjen opis projektnog zadataka|Ena Gladović|21.1.2025.|
+|0.18|Napisan (ne do kraja) Zaključak i budući rad|Ena Gladović|22.1.2025.|
+|0.19|Dodani primjeri za ispitivanje programskog rješenja|Ana Angelov|22.1.2025.|
+|0.20|Završeni primjeri za ispitivanje programskog rješenja|Ana Angelov|23.1.2025.|
+|0.21|Dodana tablica aktivnosti|Ena Gladović|24.1.2025.|
