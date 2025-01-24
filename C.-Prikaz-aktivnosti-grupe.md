@@ -88,9 +88,9 @@
 | izrada baze podataka                   |      3h    |          |          |          |          |          |          |
 | spajanje s bazom podataka              |      3h    |          |          |          |          |          |          |
 | upravljanje ulogama                    |     5h     |          |    20h      |          |          |          |          |
-| funkcionalnosti upravljanja koncertima |     60h     |          |   30h       |          |          |          |          |
+| funkcionalnosti upravljanja koncertima |     60h     |          |   20h       |          |          |          |          |
 | izrada prezentacije                    |          |          |          |          |          |          |   3.5h       |
-| rad na frontendu                    |    30h      |    12h      |      100h    |          |          |      20h    |          |
+| rad na frontendu                    |    30h      |    12h      |      80h    |          |          |      20h    |          |
 | deploy aplikacije                    |          |    12h      |          |          |     9h     |          |          |
 | dizajn aplikacije                    |          |          |          |    40h      |          |          |          |
 
