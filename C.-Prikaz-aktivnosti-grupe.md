@@ -61,4 +61,10 @@
 # Plan rada
 # Tablica aktivnosti
 # Dijagram pregleda promjena
+
+![Commits over time](https://github.com/user-attachments/assets/c05071dc-0d68-445a-805b-54d1785fe957)
+
+Dijagram prikazuje aktivnost grupe po tjednima. Prikazane su samo promjene dodane na granu 'main'. 
+
+
 # Kjučni izazovi i rješenja
